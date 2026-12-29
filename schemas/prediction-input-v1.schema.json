@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://giftolexia.local/schemas/prediction-input-v1.schema.json",
+  "title": "Phonics prediction input v1",
+  "description": "One caller-supplied word record. Word normalization is performed by the API; pronunciation fields are accepted only by the rules backend.",
+  "type": "object",
+  "required": ["word"],
+  "properties": {
+    "word": { "type": "string", "minLength": 1, "pattern": "^\\s*[A-Za-z]+\\s*$" },
+    "word_id": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "id": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "pronunciations": {
+      "type": "array",
+      "items": { "$ref": "prediction-v1.schema.json#/$defs/pronunciation" }
+    },
+    "pronunciation": { "$ref": "prediction-v1.schema.json#/$defs/pronunciation" }
+  },
+  "not": { "required": ["pronunciations", "pronunciation"] },
+  "additionalProperties": true
+}

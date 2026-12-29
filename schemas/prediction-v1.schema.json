@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://giftolexia.local/schemas/prediction-v1.schema.json",
+  "title": "Phonics prediction result v1",
+  "description": "Candidate prediction output from the rule-based or word-level ML provider. Predictions are not reviewed labels.",
+  "oneOf": [
+    { "$ref": "#/$defs/rulePrediction" },
+    { "$ref": "#/$defs/mlPrediction" }
+  ],
+  "$defs": {
+    "category": {
+      "type": "string",
+      "enum": ["cv", "vc", "cvc", "cvcc", "consonant_digraph", "consonant_blend", "magic_e", "vowel_team", "consonant_le", "multisyllabic"]
+    },
+    "segment": {
+      "type": "object",
+      "required": ["start", "end", "text"],
+      "properties": {
+        "start": { "type": "integer", "minimum": 0 },
+        "end": { "type": "integer", "minimum": 1 },
+        "text": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": true
+    },
+    "annotation": {
+      "type": "object",
+      "required": ["category", "matched_pattern", "segments", "rationale", "annotation_method", "verification_status", "source_refs", "ambiguity_notes"],
+      "properties": {
+        "category": { "$ref": "#/$defs/category" },
+        "matched_pattern": { "type": "string", "minLength": 1 },
+        "segments": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/segment" } },
+        "rationale": { "type": "string", "minLength": 1 },
+        "annotation_method": { "type": "string" },
+        "verification_status": { "type": "string", "const": "candidate" },
+        "pronunciation_variant_id": { "type": ["string", "null"] },
+        "source_refs": { "type": "array" },
+        "ambiguity_notes": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": true
+    },
+    "pronunciation": {
+      "type": "object",
+      "required": ["id", "transcription_system", "transcription", "source_id", "source_version"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "dialect": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "variety": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "transcription_system": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "transcription": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "source_id": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "source_version": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "syllable_count": { "type": "integer", "minimum": 1 },
+        "syllable_count_method": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "syllable_breakdown": { "type": "array", "items": { "type": "string", "minLength": 1, "pattern": "\\S" } }
+      },
+      "anyOf": [
+        { "required": ["dialect"] },
+        { "required": ["variety"] }
+      ],
+      "allOf": [
+        {
+          "if": { "required": ["syllable_count"] },
+          "then": { "required": ["syllable_count_method"] }
+        }
+      ],
+      "additionalProperties": true
+    },
+    "common": {
+      "type": "object",
+      "required": ["prediction_schema_version", "word_id", "input_word", "word", "prediction_source", "prediction_status", "span_metrics_supported"],
+      "properties": {
+        "prediction_schema_version": { "type": "integer", "const": 1 },
+        "word_id": { "type": "string", "minLength": 1, "pattern": "\\S" },
+        "input_word": { "type": "string", "minLength": 1, "pattern": "^\\s*[A-Za-z]+\\s*$" },
+        "word": { "type": "string", "pattern": "^[a-z]+$" },
+        "prediction_status": { "type": "string", "const": "candidate" }
+      }
+    },
+    "rulePrediction": {
+      "allOf": [
+        { "$ref": "#/$defs/common" },
+        {
+          "type": "object",
+          "required": ["categories", "annotations", "pronunciations", "warnings"],
+          "properties": {
+            "prediction_source": { "const": "rule_based" },
+            "span_metrics_supported": { "const": true },
+            "categories": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/category" } },
+            "annotations": { "type": "array", "items": { "$ref": "#/$defs/annotation" } },
+            "pronunciations": { "type": "array", "items": { "$ref": "#/$defs/pronunciation" } },
+            "warnings": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      ],
+      "additionalProperties": true
+    },
+    "mlPrediction": {
+      "allOf": [
+        { "$ref": "#/$defs/common" },
+        {
+          "type": "object",
+          "required": ["categories", "category_scores", "category_thresholds", "annotations", "model_artifact", "model_artifact_sha256"],
+          "properties": {
+            "prediction_source": { "const": "ml_tfidf_logistic" },
+            "span_metrics_supported": { "const": false },
+            "categories": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/category" } },
+            "category_scores": { "$ref": "#/$defs/scoreMap" },
+            "category_thresholds": { "$ref": "#/$defs/scoreMap" },
+            "annotations": { "type": "array", "maxItems": 0 },
+            "model_artifact": { "type": "string", "minLength": 1 },
+            "model_artifact_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+          }
+        }
+      ],
+      "additionalProperties": true
+    },
+    "scoreMap": {
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/category" },
+      "additionalProperties": { "type": "number", "minimum": 0, "maximum": 1 }
+    }
+  }
+}
