@@ -1,0 +1,60 @@
+{
+  "agreement_status": "waiting_for_both_complete_reviews",
+  "alignment_errors": [],
+  "alignment_ok": true,
+  "candidate_file": "reports\\review_fixtures\\candidates.jsonl",
+  "candidate_sha256": "50854173fff3f82a356a55a221895645a28fcc3fbb952cbd163615bc0c946c70",
+  "notes": [
+    "This report tracks process status; it does not assess annotation correctness.",
+    "Words marked needs_review are not counted as agreement-eligible completed words.",
+    "Source-derived frequency and learner-level review is tracked separately."
+  ],
+  "pilot": "ten_category_pilot",
+  "reviewers": {
+    "reviewer_a": {
+      "file": "reports\\review_fixtures\\stale_guide_reviewer.jsonl",
+      "in_progress_words": 0,
+      "invalid_or_conflicting_words": 3,
+      "needs_review_words": 0,
+      "reviewed_words": 0,
+      "status": "in_progress",
+      "structural_error_count": 3,
+      "structural_issues": [
+        {
+          "issue_codes": [
+            "annotation_guide_version_mismatch"
+          ],
+          "word_id": "pilot10-032"
+        },
+        {
+          "issue_codes": [
+            "annotation_guide_version_mismatch"
+          ],
+          "word_id": "pilot10-035"
+        },
+        {
+          "issue_codes": [
+            "annotation_guide_version_mismatch"
+          ],
+          "word_id": "pilot10-044"
+        }
+      ],
+      "unreviewed_words": 0,
+      "word_count": 3
+    },
+    "reviewer_b": {
+      "file": "reports\\review_fixtures\\reviewer_b.jsonl",
+      "in_progress_words": 0,
+      "invalid_or_conflicting_words": 0,
+      "needs_review_words": 0,
+      "reviewed_words": 3,
+      "status": "complete",
+      "structural_error_count": 0,
+      "structural_issues": [],
+      "unreviewed_words": 0,
+      "word_count": 3
+    }
+  },
+  "schema_version": 1,
+  "word_count": 3
+}

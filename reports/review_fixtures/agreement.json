@@ -1,0 +1,191 @@
+{
+  "category_presence_agreement": 0.9666666666666667,
+  "disagreements": [
+    {
+      "category": "magic_e",
+      "reviewer_a": [
+        {
+          "count": 1,
+          "pronunciation_variant_id": "",
+          "segments": [
+            [
+              1,
+              2,
+              "a"
+            ],
+            [
+              3,
+              4,
+              "e"
+            ]
+          ]
+        }
+      ],
+      "reviewer_b": [],
+      "word": "cake",
+      "word_id": "pilot10-032"
+    }
+  ],
+  "eligible_word_count": 3,
+  "exact_span_micro": {
+    "exact_shared_annotation_count": 2,
+    "f1": 0.8,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "reviewer_a_annotation_count": 3,
+    "reviewer_b_annotation_count": 2
+  },
+  "exact_word_annotation_set_agreement": 0.6666666666666666,
+  "exact_word_annotation_set_matches": 2,
+  "excluded_unreviewed_count": 0,
+  "excluded_word_pairs": [],
+  "macro_cohen_kappa": 0.6666666666666666,
+  "notes": [
+    "Only word pairs marked reviewed, human_reviewed, adjudicated, or gold by both reviewers are included.",
+    "Cohen's kappa is reported per category and can be undefined for constant marginals.",
+    "Exact span comparison includes segment boundaries and pronunciation variant ID; rationales are not compared.",
+    "Agreement statistics describe reviewer consistency, not linguistic correctness."
+  ],
+  "per_category": {
+    "consonant_blend": {
+      "both_negative": 3,
+      "both_positive": 0,
+      "cohen_kappa": null,
+      "exact_span_set_agreement": null,
+      "exact_span_set_mismatches": 0,
+      "positive_span_set_comparable_words": 0,
+      "positive_span_set_matches": 0,
+      "presence_agreement": 1.0,
+      "reviewer_a_only_positive": 0,
+      "reviewer_b_only_positive": 0,
+      "word_count": 3
+    },
+    "consonant_digraph": {
+      "both_negative": 2,
+      "both_positive": 1,
+      "cohen_kappa": 1.0,
+      "exact_span_set_agreement": 1.0,
+      "exact_span_set_mismatches": 0,
+      "positive_span_set_comparable_words": 1,
+      "positive_span_set_matches": 1,
+      "presence_agreement": 1.0,
+      "reviewer_a_only_positive": 0,
+      "reviewer_b_only_positive": 0,
+      "word_count": 3
+    },
+    "consonant_le": {
+      "both_negative": 3,
+      "both_positive": 0,
+      "cohen_kappa": null,
+      "exact_span_set_agreement": null,
+      "exact_span_set_mismatches": 0,
+      "positive_span_set_comparable_words": 0,
+      "positive_span_set_matches": 0,
+      "presence_agreement": 1.0,
+      "reviewer_a_only_positive": 0,
+      "reviewer_b_only_positive": 0,
+      "word_count": 3
+    },
+    "cv": {
+      "both_negative": 3,
+      "both_positive": 0,
+      "cohen_kappa": null,
+      "exact_span_set_agreement": null,
+      "exact_span_set_mismatches": 0,
+      "positive_span_set_comparable_words": 0,
+      "positive_span_set_matches": 0,
+      "presence_agreement": 1.0,
+      "reviewer_a_only_positive": 0,
+      "reviewer_b_only_positive": 0,
+      "word_count": 3
+    },
+    "cvc": {
+      "both_negative": 2,
+      "both_positive": 1,
+      "cohen_kappa": 1.0,
+      "exact_span_set_agreement": 1.0,
+      "exact_span_set_mismatches": 0,
+      "positive_span_set_comparable_words": 1,
+      "positive_span_set_matches": 1,
+      "presence_agreement": 1.0,
+      "reviewer_a_only_positive": 0,
+      "reviewer_b_only_positive": 0,
+      "word_count": 3
+    },
+    "cvcc": {
+      "both_negative": 3,
+      "both_positive": 0,
+      "cohen_kappa": null,
+      "exact_span_set_agreement": null,
+      "exact_span_set_mismatches": 0,
+      "positive_span_set_comparable_words": 0,
+      "positive_span_set_matches": 0,
+      "presence_agreement": 1.0,
+      "reviewer_a_only_positive": 0,
+      "reviewer_b_only_positive": 0,
+      "word_count": 3
+    },
+    "magic_e": {
+      "both_negative": 2,
+      "both_positive": 0,
+      "cohen_kappa": 0.0,
+      "exact_span_set_agreement": 0.0,
+      "exact_span_set_mismatches": 1,
+      "positive_span_set_comparable_words": 1,
+      "positive_span_set_matches": 0,
+      "presence_agreement": 0.6666666666666666,
+      "reviewer_a_only_positive": 1,
+      "reviewer_b_only_positive": 0,
+      "word_count": 3
+    },
+    "multisyllabic": {
+      "both_negative": 3,
+      "both_positive": 0,
+      "cohen_kappa": null,
+      "exact_span_set_agreement": null,
+      "exact_span_set_mismatches": 0,
+      "positive_span_set_comparable_words": 0,
+      "positive_span_set_matches": 0,
+      "presence_agreement": 1.0,
+      "reviewer_a_only_positive": 0,
+      "reviewer_b_only_positive": 0,
+      "word_count": 3
+    },
+    "vc": {
+      "both_negative": 3,
+      "both_positive": 0,
+      "cohen_kappa": null,
+      "exact_span_set_agreement": null,
+      "exact_span_set_mismatches": 0,
+      "positive_span_set_comparable_words": 0,
+      "positive_span_set_matches": 0,
+      "presence_agreement": 1.0,
+      "reviewer_a_only_positive": 0,
+      "reviewer_b_only_positive": 0,
+      "word_count": 3
+    },
+    "vowel_team": {
+      "both_negative": 3,
+      "both_positive": 0,
+      "cohen_kappa": null,
+      "exact_span_set_agreement": null,
+      "exact_span_set_mismatches": 0,
+      "positive_span_set_comparable_words": 0,
+      "positive_span_set_matches": 0,
+      "presence_agreement": 1.0,
+      "reviewer_a_only_positive": 0,
+      "reviewer_b_only_positive": 0,
+      "word_count": 3
+    }
+  },
+  "pronunciation_record_agreement": {
+    "agreement": 1.0,
+    "comparable_word_count": 3,
+    "disagreement_count": 0,
+    "disagreements": [],
+    "matching_word_count": 3
+  },
+  "reviewer_a_file": "reports/review_fixtures/reviewer_a.jsonl",
+  "reviewer_b_file": "reports/review_fixtures/reviewer_b.jsonl",
+  "reviewer_pair_count": 3
+}

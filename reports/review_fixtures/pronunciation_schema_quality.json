@@ -1,0 +1,65 @@
+{
+  "annotation_source_distribution": {},
+  "category_annotation_counts": {
+    "consonant_blend": 0,
+    "consonant_digraph": 0,
+    "consonant_le": 0,
+    "cv": 0,
+    "cvc": 1,
+    "cvcc": 0,
+    "magic_e": 0,
+    "multisyllabic": 0,
+    "vc": 0,
+    "vowel_team": 0
+  },
+  "category_word_counts": {
+    "consonant_blend": 0,
+    "consonant_digraph": 0,
+    "consonant_le": 0,
+    "cv": 0,
+    "cvc": 1,
+    "cvcc": 0,
+    "magic_e": 0,
+    "multisyllabic": 0,
+    "vc": 0,
+    "vowel_team": 0
+  },
+  "dataset_path": "reports\\review_fixtures\\pron_order_a.jsonl",
+  "dataset_sha256": "3c8342af4945a6604ba3a36bd3558121576488bba06ae9bca1735ad9767ca40d",
+  "error_count": 0,
+  "frequency_measure_distribution": {},
+  "grade_source_distribution": {},
+  "issues": [],
+  "learner_level_distribution": {},
+  "metadata_coverage": {
+    "words_with_pronunciations": 1
+  },
+  "note": "Structural/data quality report only; it does not measure linguistic accuracy.",
+  "pronunciation_dialect_distribution": {
+    "Indian English": 1,
+    "North American": 1
+  },
+  "pronunciation_source_distribution": {
+    "phase1_source_fixtures": 2
+  },
+  "pronunciation_system_distribution": {
+    "fixture-token": 2
+  },
+  "review_state_distribution": {
+    "reviewed": 1
+  },
+  "source_artifact_distribution": {},
+  "source_registry_count": 0,
+  "source_usage_distribution": {
+    "project_manual_candidate_curation": 1
+  },
+  "syllable_count_method_distribution": {
+    "fixture-provided": 2
+  },
+  "unique_normalized_words": 1,
+  "warning_count": 0,
+  "word_count": 1,
+  "word_source_distribution": {
+    "project_manual_candidate_curation": 1
+  }
+}

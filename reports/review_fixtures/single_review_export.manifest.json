@@ -1,0 +1,17 @@
+{
+  "annotation_guide_file": "annotation_guide.md",
+  "annotation_guide_sha256": "0828b727fd5fdfa436969a2e38c739fec58549c1e2919b81015b8f13bb163082",
+  "annotation_guide_version": "1.2",
+  "candidate_file": "reports\\review_fixtures\\candidates.jsonl",
+  "candidate_sha256": "50854173fff3f82a356a55a221895645a28fcc3fbb952cbd163615bc0c946c70",
+  "limitation_note": "Only one reviewer completed this synthetic fixture; independent agreement is unavailable.",
+  "output_file": "reports\\review_fixtures\\single_review_export.jsonl",
+  "output_sha256": "e9285f8337bb064d915295af218f429d927be341377918e3abce98de4c16f65c",
+  "review_date": "2026-12-27",
+  "review_mode": "single_reviewer_with_documented_limitation",
+  "reviewer_file": "reports\\review_fixtures\\reviewer_a.jsonl",
+  "reviewer_id": "reviewer_a",
+  "reviewer_sha256": "0ec2619cd8c8386f35a0840be122c31b618a35234829c3b1b5b4a4a2bf19fa1d",
+  "schema_version": 1,
+  "word_count": 3
+}

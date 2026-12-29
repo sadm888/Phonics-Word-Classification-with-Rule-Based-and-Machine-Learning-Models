@@ -1,0 +1,20 @@
+﻿[
+    {
+        "artifact_id":  "phase1-fixture-lumi_spelling_lists",
+        "source_id":  "lumi_spelling_lists",
+        "source_url":  "https://lumi-academy.org/downloads/lumi-spelling-word-lists.json",
+        "version_or_revision":  "synthetic-fixture-only",
+        "file_name":  "lumi.csv",
+        "sha256":  "9125acf7a2198ab907eab2c5ad28e843078d296057f014dba08beb20b710df17",
+        "bytes":  56
+    },
+    {
+        "artifact_id":  "phase1-fixture-lingevo_oanc_frequency",
+        "source_id":  "lingevo_oanc_frequency",
+        "source_url":  "https://lingevo.com/resources/oanc/oanc_wordfreq_written.csv",
+        "version_or_revision":  "synthetic-fixture-only",
+        "file_name":  "lingevo.csv",
+        "sha256":  "f1f7fdef4290ff9d43920151ffb50940fae8c338383870619711b59a3eb28684",
+        "bytes":  50
+    }
+]

@@ -1,0 +1,16 @@
+{
+  "adjudication_date": "2026-12-27",
+  "adjudicator": "fixture-reviewer",
+  "candidate_file": "reports/review_fixtures/unresolved_candidate.jsonl",
+  "candidate_sha256": "ed0225092b447d341fd50461171ed85f4f3e31e0fc081f4b1897d3ae78a8c69c",
+  "counts": {
+    "adjudicated_words": 0,
+    "needs_review_words": 1,
+    "word_count": 1
+  },
+  "output_file": "reports/review_fixtures/unresolved_export.jsonl",
+  "output_sha256": "5ba750c78a7b0b7285c782d72952a8293a20b5d15a9f49f335c9bb7eca8662cc",
+  "schema_version": 1,
+  "worksheet_file": "reports/review_fixtures/unresolved_worksheet.jsonl",
+  "worksheet_sha256": "2138b928500eb3939388a89471029e8731b7b303bb6239c04457b421fc711ce2"
+}

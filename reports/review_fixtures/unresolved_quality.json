@@ -1,0 +1,50 @@
+{
+  "annotation_source_distribution": {},
+  "category_annotation_counts": {
+    "consonant_blend": 0,
+    "consonant_digraph": 0,
+    "consonant_le": 0,
+    "cv": 0,
+    "cvc": 1,
+    "cvcc": 0,
+    "magic_e": 0,
+    "multisyllabic": 0,
+    "vc": 0,
+    "vowel_team": 0
+  },
+  "category_word_counts": {
+    "consonant_blend": 0,
+    "consonant_digraph": 0,
+    "consonant_le": 0,
+    "cv": 0,
+    "cvc": 1,
+    "cvcc": 0,
+    "magic_e": 0,
+    "multisyllabic": 0,
+    "vc": 0,
+    "vowel_team": 0
+  },
+  "dataset_path": "reports/review_fixtures/unresolved_export.jsonl",
+  "dataset_sha256": "5ba750c78a7b0b7285c782d72952a8293a20b5d15a9f49f335c9bb7eca8662cc",
+  "error_count": 0,
+  "frequency_measure_distribution": {},
+  "grade_source_distribution": {},
+  "issues": [],
+  "learner_level_distribution": {},
+  "metadata_coverage": {},
+  "note": "Structural/data quality report only; it does not measure linguistic accuracy.",
+  "review_state_distribution": {
+    "needs_review": 1
+  },
+  "source_artifact_distribution": {},
+  "source_registry_count": 8,
+  "source_usage_distribution": {
+    "project_manual_candidate_curation": 1
+  },
+  "unique_normalized_words": 1,
+  "warning_count": 0,
+  "word_count": 1,
+  "word_source_distribution": {
+    "project_manual_candidate_curation": 1
+  }
+}

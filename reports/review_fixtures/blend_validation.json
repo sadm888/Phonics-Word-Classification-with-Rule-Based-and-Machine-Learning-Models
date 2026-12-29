@@ -1,0 +1,53 @@
+{
+  "annotation_source_distribution": {},
+  "category_annotation_counts": {
+    "consonant_blend": 2,
+    "consonant_digraph": 0,
+    "consonant_le": 0,
+    "cv": 0,
+    "cvc": 0,
+    "cvcc": 0,
+    "magic_e": 0,
+    "multisyllabic": 0,
+    "vc": 0,
+    "vowel_team": 0
+  },
+  "category_word_counts": {
+    "consonant_blend": 2,
+    "consonant_digraph": 0,
+    "consonant_le": 0,
+    "cv": 0,
+    "cvc": 0,
+    "cvcc": 0,
+    "magic_e": 0,
+    "multisyllabic": 0,
+    "vc": 0,
+    "vowel_team": 0
+  },
+  "dataset_path": "reports\\review_fixtures\\blend_validation.jsonl",
+  "dataset_sha256": "d765b44816a9e6bd19bfc512fafac2c43b4527eadeb38eb0b17f0dd53078e6ea",
+  "error_count": 1,
+  "frequency_measure_distribution": {},
+  "grade_source_distribution": {},
+  "issues": [
+    {
+      "code": "blend_span_invalid",
+      "message": "annotation[0] must use one contiguous consonant-only span of at least two letters without an embedded listed digraph.",
+      "record_id": "blend-bad",
+      "severity": "error"
+    }
+  ],
+  "learner_level_distribution": {},
+  "metadata_coverage": {},
+  "note": "Structural/data quality report only; it does not measure linguistic accuracy.",
+  "review_state_distribution": {
+    "reviewed": 2
+  },
+  "source_artifact_distribution": {},
+  "source_registry_count": 0,
+  "source_usage_distribution": {},
+  "unique_normalized_words": 2,
+  "warning_count": 0,
+  "word_count": 2,
+  "word_source_distribution": {}
+}
